@@ -5,7 +5,7 @@ name = "Streams"
 description.en = "Open source fediverse server"
 description.fr = "Serveur fediverse open source"
 
-version = "26.12.11~ynh1"
+version = "26.12.13~ynh1"
 
 maintainers = ["Papa Dragon"]
 
@@ -51,8 +51,8 @@ ram.runtime = "50M"
 
     [resources.sources]
         [resources.sources.main]
-        url = "https://codeberg.org/streams/streams/archive/9eb8b19c0283e51a8ca5bfa0ae6498d15b40e909.tar.gz"
-        sha256 = "b1a355984ee101aaf4d02a7540829e576c008ee9dbb92c7aed2fb212c75160af"
+        url = "https://codeberg.org/streams/streams/archive/v26.12.13.tar.gz"
+        sha256 = "7adbbf5f016802cb5ef38db8f4ddb3c7ae3118be7b2f729dada36fdba307ffcd"
         autoupdate.strategy = "latest_forgejo_tag"
         autoupdate.version_regex = "^v(.*)$"
 
